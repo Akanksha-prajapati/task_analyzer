@@ -1,0 +1,144 @@
+* {
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1rem 3rem;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+section {
+  background: #111827;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.input-section, .output-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0.75rem;
+}
+
+label {
+  font-size: 0.9rem;
+  margin-bottom: 0.25rem;
+}
+
+input, textarea, select {
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid #374151;
+  background: #020617;
+  color: #e5e7eb;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  background: #4b5563;
+  color: #f9fafb;
+  font-weight: 500;
+  margin-top: 0.25rem;
+}
+
+button.primary {
+  background: #2563eb;
+}
+
+button:hover {
+  filter: brightness(1.1);
+}
+
+.bulk-input {
+  margin-top: 1rem;
+}
+
+.strategy-select {
+  margin-top: 0.5rem;
+}
+
+#status {
+  font-size: 0.85rem;
+  min-height: 1.2em;
+}
+
+.task-card {
+  border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  background: #020617;
+  border: 1px solid #1f2937;
+}
+
+.task-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.4rem;
+}
+
+.badge {
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.badge-high {
+  background: #b91c1c;
+  color: #fee2e2;
+}
+
+.badge-medium {
+  background: #92400e;
+  color: #ffedd5;
+}
+
+.badge-low {
+  background: #065f46;
+  color: #d1fae5;
+}
+
+.task-meta {
+  font-size: 0.85rem;
+  color: #9ca3af;
+  margin-bottom: 0.4rem;
+}
+
+.task-explanation {
+  font-size: 0.8rem;
+  color: #cbd5f5;
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding: 1rem 0.5rem 2rem;
+  }
+}
